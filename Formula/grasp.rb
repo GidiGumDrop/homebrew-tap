@@ -1,28 +1,28 @@
 class Grasp < Formula
   desc "Find repository conventions and enforce them as tested rules for coding agents and CI"
   homepage "https://github.com/GidiGumDrop/grasp"
-  version "0.8.1"
+  version "0.9.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/GidiGumDrop/grasp/releases/download/v0.8.1/grasp-v0.8.1-aarch64-apple-darwin.tar.gz"
-      sha256 "d3babb9d5d863fa64d2a45df6bea6906663d12a5e72e35f6175970141d997f70"
+      url "https://github.com/GidiGumDrop/grasp/releases/download/v0.9.0/grasp-v0.9.0-aarch64-apple-darwin.tar.gz"
+      sha256 "1f0e0bb8ae45feebe444385c00d09df35722b76569d7d3c29248a60882958acf"
     end
     on_intel do
-      url "https://github.com/GidiGumDrop/grasp/releases/download/v0.8.1/grasp-v0.8.1-x86_64-apple-darwin.tar.gz"
-      sha256 "b506acf6b45dd86e6e4e315e2f62543a41a52b976483b6589b4344a3b73d0189"
+      url "https://github.com/GidiGumDrop/grasp/releases/download/v0.9.0/grasp-v0.9.0-x86_64-apple-darwin.tar.gz"
+      sha256 "8eb136dccdc2821d318e1f9166fd28c427d576608b5280396c276d38fee54dc2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/GidiGumDrop/grasp/releases/download/v0.8.1/grasp-v0.8.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c1760ed56f01ffe17928960cba5e6a34c5e065d4da3dc6b44cb902b6461f7913"
+      url "https://github.com/GidiGumDrop/grasp/releases/download/v0.9.0/grasp-v0.9.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "72b7b5b18e1d97355b80622960200b24dffbe9e04d0db88c3d20bf2f9fc0d0eb"
     end
     on_intel do
-      url "https://github.com/GidiGumDrop/grasp/releases/download/v0.8.1/grasp-v0.8.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "1b9222d9e98392502b4a41cef04eaf5b8089efd24abee01b4eb0cbaf4c3d2283"
+      url "https://github.com/GidiGumDrop/grasp/releases/download/v0.9.0/grasp-v0.9.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b3641364a5ab820977f80f926b1f5dd8056fb34e1168c46fcb604adb2317f7dd"
     end
   end
 
